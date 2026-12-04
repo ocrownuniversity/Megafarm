@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Megafarm | Fresh. Convenient. Close to Home.</title>
+<meta name="theme-color" content="#1b7a35">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231b7a35'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle'%3E🌿%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1b7a35;--gd:#0f5a26;--y:#ffd400;--r:#d9261c;--bg:#f4f8f1;--t:#1d2b20;--m:#667}
+*{box-sizing:border-box;margin:0}body{font-family:Nunito,Arial,sans-serif;background:var(--bg);color:var(--t)}
+button{font:inherit;cursor:pointer;border:0}input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid #cfd8cc;border-radius:8px;margin:4px 0}
+.btn{background:var(--g);color:#fff;padding:10px 16px;border-radius:8px;font-weight:800}.btn.y{background:var(--y);color:#222}.btn.r{background:var(--r)}.btn.o{background:#fff;color:var(--g);border:2px solid var(--g)}
+header{position:sticky;top:0;z-index:20;background:var(--gd);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:20px;line-height:1}.logo small{display:block;font-size:10px;color:var(--y);font-weight:700}
+header input{flex:1;min-width:140px;margin:0;border:0}
+.ic{background:none;color:#fff;font-size:20px;position:relative;padding:4px 6px}.ic b{position:absolute;top:-4px;right:-2px;background:var(--r);border-radius:10px;font-size:11px;padding:1px 5px}
+.hero{background:linear-gradient(160deg,#dff3d3,#fff6b8);padding:22px 14px;text-align:center}
+.hero h1{font-size:30px;font-weight:900;color:var(--gd)}.hero .tag{font-weight:800;color:var(--g);font-style:italic;margin:4px 0 12px}
+.burst{display:inline-block;background:var(--r);color:#fff;font-weight:900;font-size:22px;padding:8px 26px;transform:skew(-8deg);border:3px solid var(--y);margin:6px 0}
+.offer{background:var(--y);display:inline-block;padding:10px 16px;border-radius:12px;font-weight:800;margin:10px 0}
+.info{display:grid;gap:10px;max-width:760px;margin:12px auto;text-align:left}
+@media(min-width:640px){.info{grid-template-columns:1fr 1fr}}
+.card{background:var(--gd);color:#fff;border-radius:12px;padding:12px;font-size:14px}.card b{color:var(--y)}
+#cd{font-weight:900;font-size:18px;color:var(--r)}
+.wrap{max-width:1100px;margin:auto;padding:14px}h2{color:var(--gd);margin:14px 0 8px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.chip{background:#fff;border:2px solid var(--g);color:var(--g);border-radius:20px;padding:6px 14px;font-weight:800;white-space:nowrap}.chip.on{background:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.p{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px #0001;display:flex;flex-direction:column}
+.p .im{height:120px;background:#e8f3e0;display:flex;align-items:center;justify-content:center;font-size:48px}.p img{width:100%;height:120px;object-fit:cover}
+.p .b{padding:10px;display:flex;flex-direction:column;gap:4px;flex:1}.p h3{font-size:15px}.pr{font-weight:900;color:var(--g)}.p small{color:var(--m)}.p .btn{margin-top:auto}
+.free{background:var(--r);color:#fff;font-size:11px;border-radius:10px;padding:2px 8px;font-weight:800;align-self:flex-start}
+.ov{position:fixed;inset:0;background:#0007;z-index:50;display:none;align-items:flex-end;justify-content:center}.ov.on{display:flex}
+.sh{background:#fff;width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px}
+@media(min-width:640px){.ov{align-items:center}.sh{border-radius:18px}}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eee}
+.q button{background:#eee;width:28px;height:28px;border-radius:6px;font-weight:900}
+.tabs{display:flex;gap:8px;margin-bottom:10px}.hide{display:none!important}
+.tag2{padding:2px 8px;border-radius:8px;font-size:12px;font-weight:800;background:#eee}
+footer{background:var(--gd);color:#fff;text-align:center;padding:18px;margin-top:20px;font-size:14px}
+.star{color:#e6a100;font-size:13px;cursor:pointer;font-weight:800}
+.bub{display:inline-block;padding:8px 12px;border-radius:14px;margin:3px 0;max-width:80%;text-align:left;font-size:14px}.bub.admin{background:#e8f3e0}.bub.user{background:var(--g);color:#fff}
+.msgs{height:300px;overflow:auto;background:#fafcf8;border-radius:10px;padding:8px;margin:8px 0}
+#fab{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--g);color:#fff;width:56px;height:56px;border-radius:50%;font-size:26px;box-shadow:0 4px 14px #0004}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:10px 18px;border-radius:20px;z-index:99;display:none}
+</style></head><body>
+<header>
+ <div class="logo">🌿 MEGAFARM<small>Fresh. Convenient. Close to Home.</small></div>
+ <input id="q" placeholder="Search foodstuff, pepper, frozen foods…">
+ <button class="ic" id="adminBtn" onclick="openAdmin()" title="Admin">⚙️</button>
+ <button class="ic" onclick="authOpen()" id="userBtn">👤</button>
+ <button class="ic" onclick="show('cartM')">🛒<b id="cc">0</b></button>
+</header>
+
+<section class="hero">
+ <h1>Megafarm Food Market</h1><div class="tag">Your new community food market is finally here!</div>
+ <div class="burst" id="burst">IS OPENING TOMORROW!</div>
+ <div id="cd"></div>
+ <div class="offer">🎁 SPECIAL OPENING OFFER: Shop with us during our opening celebration and get FREE PEPPER MIX!</div>
+ <div class="info">
+  <div class="card"><b>📅 Opening Date</b><br>Saturday, 5th December, 2026</div>
+  <div class="card"><b>📍 Shop Address</b><br>Opposite Quarters 2, beside New Generation International Chapel, Alabidun Area, Along Airport Road, Ibadan.</div>
+ </div>
+ <button class="btn y" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Start Shopping ↓</button>
+</section>
+
+<div class="wrap" id="shop">
+ <h2>Come shop for</h2>
+ <div class="chips" id="chips"></div>
+ <h2 id="ptitle">All Products</h2>
+ <div class="grid" id="grid"></div>
+</div>
+<footer>© 2026 Megafarm Food Market · Alabidun Area, Along Airport Road, Ibadan<br>Foodstuff · Frozen Foods · Fresh Pepper · Blended Pepper Mix · And much more!</footer>
+
+<!-- Cart -->
+<div class="ov" id="cartM"><div class="sh">
+ <div class="row"><h2 style="margin:0">Your Cart</h2><button onclick="hide('cartM')">✕</button></div>
+ <div id="cartL"></div>
+ <div class="row"><b>Total</b><b id="tot">₦0</b></div>
+ <div id="ck" class="hide">
+  <input id="cn" placeholder="Full name"><input id="cp" placeholder="Phone number" type="tel">
+  <select id="cm"><option value="delivery">Delivery</option><option value="pickup">Pickup at shop</option></select>
+  <textarea id="ca" rows="2" placeholder="Delivery address"></textarea>
+  <button class="btn" style="width:100%" onclick="placeOrder()">Place Order</button>
+ </div>
+ <button class="btn y" style="width:100%;margin-top:8px" id="coBtn" onclick="checkout()">Checkout</button>
+</div></div>
+
+<!-- Auth -->
+<div class="ov" id="authM"><div class="sh">
+ <div class="row"><h2 style="margin:0" id="at">Sign in</h2><button onclick="hide('authM')">✕</button></div>
+ <div id="out">
+  <input id="ae" type="email" placeholder="Email"><input id="ap" type="password" placeholder="Password (min 6)">
+  <button class="btn" style="width:100%" onclick="auth(false)">Sign in</button>
+  <button class="btn o" style="width:100%;margin-top:8px" onclick="auth(true)">Create account</button>
+  <p style="text-align:center;margin-top:8px"><a href="#" onclick="reset();return false">Forgot password?</a></p>
+ </div>
+ <div id="in" class="hide"><p id="who" style="margin:8px 0"></p>
+  <button class="btn o" style="width:100%" onclick="myOrders()">My Orders</button>
+  <div id="mo"></div>
+  <button class="btn r" style="width:100%;margin-top:8px" onclick="logout()">Sign out</button></div>
+</div></div>
+
+<!-- Admin -->
+<div class="ov" id="adM"><div class="sh" style="max-width:720px">
+ <div class="row"><h2 style="margin:0">Admin Panel</h2><button onclick="hide('adM')">✕</button></div>
+ <div class="tabs"><button class="btn" onclick="tab('pr')">Products</button><button class="btn o" onclick="tab('or')">Orders</button><button class="btn o" onclick="tab('ch')">Chats</button></div>
+ <div id="tpr">
+  <input id="pn" placeholder="Product name"><input id="pp" type="number" placeholder="Price (₦)">
+  <select id="pc"></select><input id="pu" placeholder="Unit (e.g. 1 bucket, 1 kg)">
+  <input id="pe" placeholder="Emoji (if no image)" maxlength="4">
+  <input id="pf" type="file" accept="image/*"><input id="pi" placeholder="…or image URL">
+  <label><input type="checkbox" id="pg" style="width:auto"> Gets FREE Pepper Mix (opening offer)</label>
+  <label><input type="checkbox" id="ps" style="width:auto" checked> In stock</label>
+  <input type="hidden" id="pid">
+  <button class="btn" style="width:100%;margin-top:8px" onclick="saveProd()" id="sv">Save product</button>
+  <div id="al"></div>
+ </div>
+ <div id="tor" class="hide"></div><div id="tch" class="hide"></div>
+</div></div>
+<button id="fab" onclick="openChat()" title="Chat with us">💬</button>
+<div class="ov" id="chatM"><div class="sh">
+ <div class="row"><h2 style="margin:0">💬 Chat with Megafarm</h2><button onclick="closeChat()">✕</button></div>
+ <div class="msgs" id="cmsgs"></div>
+ <div style="display:flex;gap:8px"><input id="ctext" placeholder="Type a message…" style="margin:0" onkeydown="if(event.key==='Enter')sendChat()"><button class="btn" onclick="sendChat()">Send</button></div>
+</div></div>
+<div class="ov" id="revM"><div class="sh">
+ <div class="row"><h2 style="margin:0" id="rt">Reviews</h2><button onclick="hide('revM')">✕</button></div>
+ <div id="rl"></div>
+ <div id="rf" class="hide"><b>Write a review</b>
+  <select id="rr"><option value="5">★★★★★ Excellent</option><option value="4">★★★★ Good</option><option value="3">★★★ Okay</option><option value="2">★★ Poor</option><option value="1">★ Bad</option></select>
+  <textarea id="rx" rows="3" maxlength="400" placeholder="Share your experience…"></textarea>
+  <button class="btn" style="width:100%" onclick="submitRev()">Submit review</button></div>
+ <p id="rs" style="text-align:center;margin-top:8px">Sign in to leave a review.</p>
+</div></div>
+<div id="toast"></div>
+
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,signOut,sendPasswordResetEmail} from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+import {getFirestore,collection,getDocs,addDoc,setDoc,doc,deleteDoc,updateDoc,query,where,orderBy,serverTimestamp,onSnapshot} from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+
+const app=initializeApp({apiKey:"AIzaSyAW606_4tcIJcovZa-bAI30mSI_W6aHiYA",authDomain:"ocrown-restaurant.firebaseapp.com",projectId:"ocrown-restaurant",storageBucket:"ocrown-restaurant.firebasestorage.app",messagingSenderId:"312914911792",appId:"1:312914911792:web:98a5fdbe60f7ea739bc3f5"});
+const auth=getAuth(app),db=getFirestore(app);
+const ADMINS=["oladejiridwanopeyemi@gmail.com","megafarm@gmail.com"];
+const CATS=["Foodstuff","Frozen Foods","Fresh Pepper","Blended Pepper Mix"];
+const COL={products:"megafarm_products",orders:"megafarm_orders",reviews:"megafarm_reviews",chats:"megafarm_chats"}; // separate from restaurant data
+const SAMPLE=[
+ {id:"s1",name:"Blended Pepper Mix (Bucket)",price:3500,cat:"Blended Pepper Mix",unit:"1 bucket",emoji:"🌶️",free:true,stock:true},
+ {id:"s2",name:"Fresh Tatashe (Red Pepper)",price:2500,cat:"Fresh Pepper",unit:"1 basket",emoji:"🫑",stock:true},
+ {id:"s3",name:"Fresh Atarodo",price:2000,cat:"Fresh Pepper",unit:"1 basket",emoji:"🌶️",stock:true},
+ {id:"s4",name:"Frozen Chicken",price:6500,cat:"Frozen Foods",unit:"1 kg",emoji:"🍗",stock:true},
+ {id:"s5",name:"Frozen Fish (Titus)",price:5500,cat:"Frozen Foods",unit:"1 kg",emoji:"🐟",stock:true},
+ {id:"s6",name:"Rice (Local)",price:2200,cat:"Foodstuff",unit:"1 derica",emoji:"🍚",stock:true},
+ {id:"s7",name:"Beans (Brown)",price:2000,cat:"Foodstuff",unit:"1 derica",emoji:"🫘",stock:true},
+ {id:"s8",name:"Garri (White)",price:1200,cat:"Foodstuff",unit:"1 derica",emoji:"🥣",stock:true}];
+let P=[],cart=JSON.parse(localStorage.getItem("mf_cart")||"[]"),cat="All",user=null,isAdmin=false;
+const $=id=>document.getElementById(id),N=n=>"₦"+Number(n).toLocaleString();
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const toast=m=>{const t=$("toast");t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",2600)};
+const show=id=>{$(id).classList.add("on");if(id==="cartM")drawCart()},hide=id=>$(id).classList.remove("on");
+Object.assign(window,{show,hide});
+
+// On-device image compression -> base64 (no Firebase Storage needed, same method as the original store)
+function compressImageFile(file,maxDim=800,quality=0.7){return new Promise((res,rej)=>{const im=new Image(),u=URL.createObjectURL(file);
+ im.onload=()=>{let{width:w,height:h}=im;if(w>maxDim||h>maxDim){if(w>h){h=Math.round(h*maxDim/w);w=maxDim}else{w=Math.round(w*maxDim/h);h=maxDim}}
+  const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(im,0,0,w,h);URL.revokeObjectURL(u);res(c.toDataURL("image/jpeg",quality))};
+ im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error("Invalid image"))};im.src=u})}
+
+// Countdown to opening
+const OPEN=new Date("2026-12-05T08:00:00");
+function tick(){const d=OPEN-new Date();if(d<=0){$("burst").textContent="WE ARE NOW OPEN!";$("cd").textContent="Come shop with us today 🎉";return}
+ const h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);$("cd").textContent=`Opens in ${h}h ${m}m ${s}s`}
+tick();setInterval(tick,1000);
+
+// Products
+async function load(){try{const s=await getDocs(collection(db,COL.products));P=s.docs.map(d=>({id:d.id,...d.data()}))}catch(e){console.warn(e)}
+ if(!P.length)P=SAMPLE;await loadReviews();draw()}
+function draw(){const q=$("q").value.toLowerCase();
+ $("chips").innerHTML=["All",...CATS].map(c=>`<button class="chip ${c===cat?"on":""}" data-c="${c}">${c}</button>`).join("");
+ $("ptitle").textContent=cat==="All"?"All Products":cat;
+ const L=P.filter(p=>(cat==="All"||p.cat===cat)&&p.name.toLowerCase().includes(q));
+ $("grid").innerHTML=L.map(p=>`<div class="p"><div class="im">${p.img?`<img src="${esc(p.img)}" alt="">`:esc(p.emoji||"🛒")}</div><div class="b">
+  ${p.free?'<span class="free">+ FREE Pepper Mix</span>':""}<h3>${esc(p.name)}</h3><small>${esc(p.unit||"")}</small>${stars(p.id)}<div class="pr">${N(p.price)}</div>
+  <button class="btn" ${p.stock===false?"disabled":""} data-a="${p.id}">${p.stock===false?"Out of stock":"Add to cart"}</button></div></div>`).join("")||"<p>No products found.</p>"}
+$("chips").onclick=e=>{if(e.target.dataset.c){cat=e.target.dataset.c;draw()}};
+$("q").oninput=draw;
+$("grid").onclick=e=>{if(e.target.dataset.r)return openRev(e.target.dataset.r);const id=e.target.dataset.a;if(!id)return;const p=P.find(x=>x.id===id),i=cart.find(x=>x.id===id);
+ i?i.qty++:cart.push({id,name:p.name,price:p.price,unit:p.unit||"",qty:1});save();toast("Added to cart")};
+
+// Cart
+const save=()=>{localStorage.setItem("mf_cart",JSON.stringify(cart));$("cc").textContent=cart.reduce((a,b)=>a+b.qty,0)};save();
+function drawCart(){$("cartL").innerHTML=cart.map((i,x)=>`<div class="row"><div><b>${esc(i.name)}</b><br><small>${N(i.price)}</small></div>
+ <div class="q"><button data-m="${x}">−</button> ${i.qty} <button data-p="${x}">+</button></div></div>`).join("")||"<p>Your cart is empty.</p>";
+ $("tot").textContent=N(cart.reduce((a,b)=>a+b.price*b.qty,0));$("ck").classList.add("hide");$("coBtn").classList.toggle("hide",!cart.length)}
+$("cartL").onclick=e=>{const d=e.target.dataset;if(d.p!==undefined)cart[d.p].qty++;else if(d.m!==undefined&&--cart[d.m].qty<1)cart.splice(d.m,1);else if(d.m===undefined&&d.p===undefined)return;save();drawCart()};
+window.checkout=()=>{if(!user){hide("cartM");authOpen();return toast("Please sign in to checkout")}$("ck").classList.remove("hide");$("coBtn").classList.add("hide")};
+window.placeOrder=async()=>{const n=$("cn").value.trim(),p=$("cp").value.trim(),m=$("cm").value,a=$("ca").value.trim();
+ if(!n||!p||(m==="delivery"&&!a))return toast("Fill in all details");
+ try{const o={uid:user.uid,email:user.email,name:n,phone:p,mode:m,address:a,items:cart,total:cart.reduce((x,y)=>x+y.price*y.qty,0),
+  freePepperMix:new Date()<new Date("2026-12-06T00:00:00")||P.some(x=>x.free&&cart.some(c=>c.id===x.id)),status:"pending",created:serverTimestamp()};
+  await addDoc(collection(db,COL.orders),o);cart=[];save();hide("cartM");toast("Order placed! 🎉 We'll contact you shortly.")}catch(e){toast("Could not place order: "+e.code)}};
+
+// Auth
+window.authOpen=()=>show("authM");
+window.auth=async c=>{try{const e=$("ae").value.trim(),p=$("ap").value;c?await createUserWithEmailAndPassword(auth,e,p):await signInWithEmailAndPassword(auth,e,p);hide("authM")}catch(x){toast(x.code.replace("auth/","").replace(/-/g," "))}};
+window.reset=async()=>{const e=$("ae").value.trim();if(!e)return toast("Enter your email first");try{await sendPasswordResetEmail(auth,e);toast("Reset link sent")}catch(x){toast(x.code)}};
+window.logout=()=>signOut(auth).then(()=>hide("authM"));
+onAuthStateChanged(auth,u=>{user=u;isAdmin=!!u&&ADMINS.includes((u.email||"").toLowerCase());
+ $("out").classList.toggle("hide",!!u);$("in").classList.toggle("hide",!u);$("at").textContent=u?"My Account":"Sign in";
+ $("who").textContent=u?u.email:"";$("adminBtn").classList.toggle("hide",!isAdmin);$("userBtn").textContent=u?"✅":"👤";if(!u){uC&&uC();uC=null;hide("chatM")}if($("revM").classList.contains("on"))renderRev()});
+$("adminBtn").classList.add("hide");
+window.myOrders=async()=>{const s=await getDocs(query(collection(db,COL.orders),where("uid","==",user.uid)));
+ $("mo").innerHTML=s.docs.map(d=>d.data()).sort((a,b)=>(b.created?.seconds||0)-(a.created?.seconds||0)).map(o=>`<div class="row"><div>${N(o.total)} · ${o.items.length} item(s)</div><span class="tag2">${o.status}</span></div>`).join("")||"<p>No orders yet.</p>"};
+
+// Admin (UI gate only — also enforce in Firestore rules!)
+window.openAdmin=()=>{if(!isAdmin)return toast("Admins only");$("pc").innerHTML=CATS.map(c=>`<option>${c}</option>`).join("");show("adM");adminList()};
+window.tab=t=>{$("tpr").classList.toggle("hide",t!=="pr");$("tor").classList.toggle("hide",t!=="or");$("tch").classList.toggle("hide",t!=="ch");
+ if(t!=="ch"){uL&&uL();uL=null;uA&&uA();uA=null;curChat=null}t==="or"?adminOrders():t==="ch"?adminChats():adminList()};
+async function adminList(){await load();$("al").innerHTML=P.filter(p=>!p.id.startsWith("s")||p.id.length>2).map(p=>`<div class="row"><div>${esc(p.emoji||"")} <b>${esc(p.name)}</b> · ${N(p.price)}</div><div><button class="btn o" data-e="${p.id}">Edit</button> <button class="btn r" data-d="${p.id}">Del</button></div></div>`).join("")}
+$("al").onclick=async e=>{const d=e.target.dataset,p=P.find(x=>x.id===(d.e||d.d));if(!p)return;
+ if(d.d){if(confirm("Delete "+p.name+"?")){try{await deleteDoc(doc(db,COL.products,p.id));adminList()}catch(x){toast("Not a saved product")}}}
+ else{$("pid").value=p.id;$("pn").value=p.name;$("pp").value=p.price;$("pc").value=p.cat;$("pu").value=p.unit||"";$("pe").value=p.emoji||"";$("pi").value=p.img||"";$("pg").checked=!!p.free;$("ps").checked=p.stock!==false;$("sv").textContent="Update product"}};
+window.saveProd=async()=>{try{let img=$("pi").value.trim();const f=$("pf").files[0];
+ if(f){img=await compressImageFile(f,800,0.7);if(img.length>900000)return toast("Image too large, pick a smaller one")}
+ const d={name:$("pn").value.trim(),price:+$("pp").value,cat:$("pc").value,unit:$("pu").value.trim(),emoji:$("pe").value.trim(),img,free:$("pg").checked,stock:$("ps").checked};
+ if(!d.name||!d.price)return toast("Name and price required");
+ const id=$("pid").value;id&&!id.startsWith("s")?await setDoc(doc(db,COL.products,id),d):await addDoc(collection(db,COL.products),d);
+ ["pn","pp","pu","pe","pi","pid","pf"].forEach(i=>$(i).value="");$("sv").textContent="Save product";toast("Saved ✅");adminList()}catch(e){toast("Error: "+e.code)}};
+async function adminOrders(){const s=await getDocs(query(collection(db,COL.orders),orderBy("created","desc")));
+ $("tor").innerHTML=s.docs.map(d=>{const o=d.data();return `<div class="row" style="align-items:flex-start"><div><b>${esc(o.name)}</b> · ${esc(o.phone)}<br><small>${o.mode==="pickup"?"Pickup":esc(o.address)}</small><br>${o.items.map(i=>esc(i.name)+" ×"+i.qty).join(", ")}<br><b>${N(o.total)}</b> ${o.freePepperMix?"🎁 Free pepper mix":""}</div>
+ <select data-o="${d.id}" style="width:auto">${["pending","confirmed","delivered","cancelled"].map(x=>`<option ${x===o.status?"selected":""}>${x}</option>`).join("")}</select></div>`}).join("")||"<p>No orders yet.</p>"}
+$("tor").onchange=async e=>{if(e.target.dataset.o){await updateDoc(doc(db,COL.orders,e.target.dataset.o),{status:e.target.value});toast("Status updated")}};
+// ---------- Reviews ----------
+let R={},curP=null,uC=null,uA=null,uL=null,curChat=null;
+async function loadReviews(){try{const s=await getDocs(collection(db,COL.reviews));R={};s.docs.forEach(d=>{const r={id:d.id,...d.data()};(R[r.pid]=R[r.pid]||[]).push(r)})}catch(e){console.warn(e)}}
+function stars(id){const l=R[id]||[];if(!l.length)return `<span class="star" data-r="${id}">☆ Rate this</span>`;
+ return `<span class="star" data-r="${id}">★ ${(l.reduce((a,b)=>a+b.rating,0)/l.length).toFixed(1)} (${l.length})</span>`}
+window.openRev=id=>{curP=id;show("revM");renderRev()};
+function renderRev(){const p=P.find(x=>x.id===curP);if(!p)return;$("rt").textContent=p.name;
+ const L=(R[curP]||[]).sort((a,b)=>(b.created?.seconds||0)-(a.created?.seconds||0));
+ $("rl").innerHTML=L.map(r=>`<div class="row" style="align-items:flex-start"><div><b>${esc(r.name)}</b> <span class="star">${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)}</span><br>${esc(r.text)}</div>${isAdmin?`<button class="btn r" data-x="${r.id}">✕</button>`:""}</div>`).join("")||"<p>No reviews yet. Be the first!</p>";
+ $("rf").classList.toggle("hide",!user);$("rs").classList.toggle("hide",!!user)}
+$("rl").onclick=async e=>{const id=e.target.dataset.x;if(!id||!confirm("Delete this review?"))return;
+ try{await deleteDoc(doc(db,COL.reviews,id));await loadReviews();renderRev();draw()}catch(x){toast("Error: "+x.code)}};
+window.submitRev=async()=>{const t=$("rx").value.trim();if(!t)return toast("Write something first");
+ try{await setDoc(doc(db,COL.reviews,curP+"_"+user.uid),{pid:curP,uid:user.uid,name:(user.email||"customer").split("@")[0],rating:+$("rr").value,text:t,created:serverTimestamp()});
+  $("rx").value="";await loadReviews();renderRev();draw();toast("Thanks for your review ⭐")}catch(e){toast("Error: "+e.code)}};
+
+// ---------- Chat ----------
+const bubbles=docs=>docs.map(d=>{const m=d.data();return `<div style="text-align:${m.from==="admin"?"left":"right"}"><span class="bub ${m.from}">${esc(m.text)}</span></div>`}).join("");
+window.openChat=()=>{if(!user){authOpen();return toast("Sign in to chat with us")}show("chatM");uC&&uC();
+ uC=onSnapshot(query(collection(db,COL.chats,user.uid,"messages"),orderBy("created")),s=>{$("cmsgs").innerHTML='<div><span class="bub admin">Hi! 👋 Welcome to Megafarm. How can we help you today?</span></div>'+bubbles(s.docs);$("cmsgs").scrollTop=1e9},e=>toast("Chat error: "+e.code))};
+window.closeChat=()=>{hide("chatM");uC&&uC();uC=null};
+window.sendChat=async()=>{const t=$("ctext").value.trim();if(!t||!user)return;$("ctext").value="";
+ try{await setDoc(doc(db,COL.chats,user.uid),{uid:user.uid,email:user.email,last:t,unread:true,updated:serverTimestamp()},{merge:true});
+  await addDoc(collection(db,COL.chats,user.uid,"messages"),{from:"user",text:t,created:serverTimestamp()})}catch(e){toast("Could not send: "+e.code)}};
+function adminChats(){curChat=null;uL&&uL();
+ uL=onSnapshot(query(collection(db,COL.chats),orderBy("updated","desc")),s=>{if(curChat)return;
+  $("tch").innerHTML=s.docs.map(d=>{const c=d.data();return `<div class="row" data-c="${d.id}" data-m="${esc(c.email)}" style="cursor:pointer"><div><b>${esc(c.email)}</b><br><small>${esc(c.last)}</small></div>${c.unread?'<span class="free">new</span>':""}</div>`}).join("")||"<p>No chats yet.</p>"})}
+$("tch").onclick=async e=>{const r=e.target.closest("[data-c]"),b=e.target.dataset.back;
+ if(b!==undefined){uA&&uA();uA=null;return adminChats()}
+ if(!r)return;curChat=r.dataset.c;
+ $("tch").innerHTML=`<button class="btn o" data-back="1">← All chats</button> <b>${r.dataset.m}</b><div class="msgs" id="amsgs"></div>
+  <div style="display:flex;gap:8px"><input id="atext" placeholder="Reply…" style="margin:0"><button class="btn" id="asend">Send</button></div>`;
+ try{await updateDoc(doc(db,COL.chats,curChat),{unread:false})}catch(x){}
+ uA&&uA();uA=onSnapshot(query(collection(db,COL.chats,curChat,"messages"),orderBy("created")),s=>{$("amsgs").innerHTML=bubbles(s.docs);$("amsgs").scrollTop=1e9});
+ const send=async()=>{const t=$("atext").value.trim();if(!t)return;$("atext").value="";
+  try{await addDoc(collection(db,COL.chats,curChat,"messages"),{from:"admin",text:t,created:serverTimestamp()});await updateDoc(doc(db,COL.chats,curChat),{last:"You: "+t,unread:false,updated:serverTimestamp()})}catch(x){toast("Error: "+x.code)}};
+ $("asend").onclick=send;$("atext").onkeydown=ev=>{if(ev.key==="Enter")send()}};
+load();
+</script></body></html>
